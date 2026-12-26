@@ -54,21 +54,37 @@ export default function Propos() {
             <div className="space-y-12">
                 <div className="relative pl-8 border-l-2 border-blue-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-blue-600 rounded-full shadow-[0_0_10px_#2563eb]"></div>
-                    <span className="text-blue-400 text-sm font-bold uppercase tracking-wider">2024 - 2025</span>
-                    <h4 className="text-xl font-bold text-white mt-1">Stage Développeur - LICIIS (URCA)</h4>
+                    <span className="text-blue-400 text-sm font-bold uppercase tracking-wider">4 mai - 26 juin 2026</span>
+                    <h4 className="text-xl font-bold text-white mt-1">Stage Développeur - Université de Reims Champagne-Ardenne (Pôle Service aux Usagers)</h4>
                     <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
-                    <p className="text-gray-300 leading-relaxed">
-                        Mise en place et personnalisation d&apos;une instance <strong>WorkAdventure</strong>. Rédaction du cahier des charges, correction de bugs et déploiement sur serveurs locaux.
-                    </p>
+                    <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
+                        <li>Application de gestion de stock et de demandes de matériel informatique (<strong>Symfony</strong>, JavaScript, HTML, CSS, outils de qualité de code)</li>
+                        <li>Analyse du projet, maquettes, cahier des charges, conception de la base de données</li>
+                        <li>Déploiement sur un serveur et configuration de celui-ci</li>
+                    </ul>
                 </div>
 
                 <div className="relative pl-8 border-l-2 border-blue-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
-                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">2023 - 2024</span>
-                    <h4 className="text-xl font-bold text-white mt-1">Stage Développement WEB - LICIIS (URCA)</h4>
-                    <p className="text-gray-300 leading-relaxed">
-                        Création d&apos;un site vitrine sous <strong>WordPress</strong>. Développement de deux plugins PHP sur-mesure pour l&apos;intégration de flux de recherche (API HAL) et réseaux sociaux.
-                    </p>
+                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">Janvier - février 2025</span>
+                    <h4 className="text-xl font-bold text-white mt-1">Stage Développeur - LICIIS (laboratoire d&apos;informatique)</h4>
+                    <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
+                    <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
+                        <li>Instanciation de <strong>WorkAdventure</strong> sur les serveurs du laboratoire, tests et corrections en TypeScript</li>
+                        <li>Cahier des charges et fonctionnalités demandées ; application de communication en C#</li>
+                    </ul>
+                </div>
+
+                <div className="relative pl-8 border-l-2 border-blue-500/30">
+                    <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
+                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">Mai - juin 2024</span>
+                    <h4 className="text-xl font-bold text-white mt-1">Stage Développeur Web - LICIIS</h4>
+                    <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
+                    <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
+                        <li>Cahier des charges et développement d&apos;un site vitrine sous <strong>WordPress</strong></li>
+                        <li>Animations et calculs personnalisés (JavaScript, PHP, CSS)</li>
+                        <li>Plug-ins PHP pour connecter le site à HAL et aux réseaux sociaux</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -83,7 +99,7 @@ export default function Propos() {
             <div className="space-y-12">
                 <div className="relative pl-8 border-l-2 border-green-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-green-500 rounded-full shadow-[0_0_10px_#22c55e]"></div>
-                    <span className="text-green-400 text-sm font-bold uppercase tracking-wider">2025 - 2026 (En cours)</span>
+                    <span className="text-green-400 text-sm font-bold uppercase tracking-wider">2025 - 2027 (En cours)</span>
                     <h4 className="text-xl font-bold text-white mt-1 underline underline-offset-4 decoration-blue-500">BUT Informatique - IUT de Reims</h4>
                     <p className="text-gray-300 mt-2">
                         Parcours <strong>Réalisation d&apos;applications</strong> : conception, développement et validation. Spécialisation web et logiciel.
