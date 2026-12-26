@@ -37,7 +37,7 @@ export function Footer() {
                         </p>
                         <div className="flex space-x-4">
                             <Link href="https://github.com/SandjyGAUDIN" target="_blank" className="text-gray-400 hover:text-white transition-colors"><FaGithub size={22} /></Link>
-                            <Link href="https://www.linkedin.com/in/sandjy-gaudin-665525290/" target="_blank" className="text-gray-400 hover:text-white transition-colors"><FaLinkedin size={22} /></Link>
+                            <Link href="https://www.linkedin.com/in/sandjy-g-665525290/" target="_blank" className="text-gray-400 hover:text-white transition-colors"><FaLinkedin size={22} /></Link>
                         </div>
                     </div>
 
