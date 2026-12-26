@@ -101,7 +101,7 @@ export function ContactSection() {
                   className="bg-gray-800 p-4 rounded-xl hover:bg-blue-600 transition-all hover:-translate-y-1"
                   aria-label="Profil GitHub de Sandjy Gaudin"
                 >
-                  <SiGithub className="h-6 w-6" />
+                  <SiGithub className="h-6 w-6" aria-hidden="true" />
                 </a>
                 <a 
                   href="https://www.linkedin.com/in/sandjy-gaudin-665525290/" 

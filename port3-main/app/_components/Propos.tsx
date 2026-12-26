@@ -66,7 +66,7 @@ export default function Propos() {
             <div className="space-y-12">
                 <div className="relative pl-8 border-l-2 border-blue-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-blue-600 rounded-full shadow-[0_0_10px_#2563eb]"></div>
-                    <span className="text-blue-400 text-sm font-bold uppercase tracking-wider">4 mai - 26 juin 2026</span>
+                    <span className="text-blue-400 text-sm font-bold uppercase tracking-wider">4 mai - 03 juillet 2026</span>
                     <h4 className="text-xl font-bold text-white mt-1">Stage Développeur - Université de Reims Champagne-Ardenne (Pôle Service aux Usagers)</h4>
                     <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
                     <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
@@ -78,7 +78,7 @@ export default function Propos() {
 
                 <div className="relative pl-8 border-l-2 border-blue-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
-                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">Janvier - février 2025</span>
+                    <span className="text-gray-400 text-sm font-bold uppercase tracking-wider">Janvier - février 2025</span>
                     <h4 className="text-xl font-bold text-white mt-1">Stage Développeur - LICIIS (laboratoire d&apos;informatique)</h4>
                     <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
                     <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
@@ -89,7 +89,7 @@ export default function Propos() {
 
                 <div className="relative pl-8 border-l-2 border-blue-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
-                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">Mai - juin 2024</span>
+                    <span className="text-gray-400 text-sm font-bold uppercase tracking-wider">Mai - juin 2024</span>
                     <h4 className="text-xl font-bold text-white mt-1">Stage Développeur Web - LICIIS</h4>
                     <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
                     <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
@@ -121,7 +121,7 @@ export default function Propos() {
 
                 <div className="relative pl-8 border-l-2 border-green-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
-                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">2023 - 2025</span>
+                    <span className="text-gray-400 text-sm font-bold uppercase tracking-wider">2023 - 2025</span>
                     <h4 className="text-xl font-bold text-white mt-1">BTS SIO Option SLAM</h4>
                     <p className="text-gray-400">Lycée Honoré d&apos;Estienne d&apos;Orves, Nice</p>
                     <p className="text-gray-300 mt-2">
@@ -132,7 +132,7 @@ export default function Propos() {
 
                 <div className="relative pl-8 border-l-2 border-green-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-gray-700 rounded-full"></div>
-                    <span className="text-gray-500 text-sm font-bold uppercase tracking-wider">2023</span>
+                    <span className="text-gray-400 text-sm font-bold uppercase tracking-wider">2023</span>
                     <h4 className="text-xl font-bold text-white mt-1">Baccalauréat STI2D</h4>
                     <p className="text-gray-400">Lycée Franklin Roosevelt, Reims</p>
                     <p className="text-gray-300 mt-2 text-sm">

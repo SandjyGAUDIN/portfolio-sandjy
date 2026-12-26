@@ -76,7 +76,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="fr"> {/* Changé de "en" à "fr" car ton contenu est en français */}
+    <html lang="fr">
       <head>
         <script
           type="application/ld+json"

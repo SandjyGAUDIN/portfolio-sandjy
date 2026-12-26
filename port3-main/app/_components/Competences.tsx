@@ -116,8 +116,8 @@ export function Skills() {
                 aria-pressed={activeTab === tab}
                 className={`cursor-pointer text-sm md:text-base px-6 py-2 rounded-full transition-all
                   ${activeTab === tab
-                    ? "bg-blue-500 text-white shadow-lg shadow-blue-500/20"
-                    : "bg-transparent border border-blue-500 text-blue-500 hover:bg-blue-500/10"}
+                    ? "bg-blue-700 text-white shadow-lg shadow-blue-500/20"
+                    : "bg-transparent border border-blue-500 text-blue-300 hover:bg-blue-500/10"}
                 `}
               >
                 {tab === "languages" && "Langages & Frameworks"}

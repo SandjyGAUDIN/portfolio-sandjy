@@ -50,7 +50,7 @@ export default function CompactHero() {
             {displayedText}
             <span className="animate-pulse">|</span>
           </h2>
-          <p className="mt-4 text-blue-100/80 max-w-lg">
+          <p className="mt-4 text-blue-50 max-w-lg">
             Développeur passionné basé à Reims, spécialisé dans la création d&apos;applications robustes et d&apos;interfaces web modernes.
           </p>
         </div>
@@ -60,8 +60,9 @@ export default function CompactHero() {
             src="/Images/Sandjyphoto.png"
             alt="Photo de profil de Sandjy Gaudin - Développeur Informatique"
             fill
-            className="object-cover"
+            className="object-cover object-top"
             priority
+            sizes="(max-width: 768px) 128px, 160px"
           />
         </div>
       </div>

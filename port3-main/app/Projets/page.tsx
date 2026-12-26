@@ -3,6 +3,7 @@
 import { Header } from '../_components/Header';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
+import { Package } from "lucide-react";
 import { Footer } from '../_components/Footer';
 
 // Note : Dans Next.js App Router, les metadata se mettent normalement dans un fichier 
@@ -12,6 +13,38 @@ import { Footer } from '../_components/Footer';
 export default function ProjetsPage() {
   const projects = [
     {
+          title: "Gestion de stock et de matériel informatique",
+          description: "Projet réalisé en stage à l’Université de Reims Champagne-Ardenne (mai - juin 2026) : une application de gestion du stock et des demandes de matériel informatique. J’ai travaillé sur l’analyse du projet, les maquettes, le cahier des charges et la conception de la base de données, puis mis en place et configuré le serveur pour le déploiement.",
+          image: "/Images/ProjetStage.png",
+          Tags: "Symfony, PHP, MariaDB, JavaScript, HTML, CSS, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP",
+          link: "#",
+          alt: "Illustration : application interne réalisée en stage",
+        },
+        {
+          title: "WayFinder - Back-end",
+          description: "Projet académique (SAÉ 5.01) mené en équipe de cinq étudiants de l’IUT de Reims : une application web de chasse au trésor complète et conteneurisée, en méthode agile. Les administrateurs créent et gèrent les chasses, les énigmes géographiques (texte, QCM, QR codes, GPS) et les comptes. Une API sécurisée est utilisée par le front-end React. Suivi avec les issues GitLab, branches dédiées et relecture obligatoire de chaque Merge Request.",
+          image: "/Images/WayFinder.png",
+          Tags: "Symfony 7.4, PHP 8.4, PostgreSQL 16, Twig, Composer, Docker, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP, GitLab",
+          link: "#",
+          alt: "Page d’accueil de l’application WayFinder - Back-end",
+        },
+        {
+          title: "WayFinder - Front-end",
+          description: "Application de chasse au trésor jouable entièrement en ligne, seul ou en équipe, avec une interface fluide, pensée d’abord pour le mobile et adaptée à tous les écrans. Elle communique avec un back-end Symfony / API Platform via une API REST sécurisée et gère l’authentification, la carte interactive et la position GPS, la résolution des énigmes en temps réel et le score en direct. Suivi avec les issues GitLab, branches dédiées et relecture obligatoire de chaque Merge Request.",
+          image: "/Images/WayFinderFront.png",
+          Tags: "React 19, TypeScript, Vite, Wouter, Bootstrap 5, Bootstrap Icons, Vite PWA, jsQR, ESLint, Prettier, Stylelint, Husky, GitLab",
+          link: "#",
+          alt: "Page d’accueil de l’application WayFinder - Front-end",
+        },
+        {
+          title: "Buddy System",
+          description: "Plateforme de mentorat proposée par l’URCA, qui permet aux étudiants internationaux et locaux ainsi qu’aux familles de Reims de se rencontrer, d’échanger et d’organiser des activités : profils, recherche, parrainage, messagerie et événements.",
+          image: "/Images/BuddySystem.png",
+          Tags: "Symfony 7, PHP 8.4, MariaDB, phpMyAdmin, Twig, Bootstrap 5, JavaScript, Codeception, Foundry, Docker",
+          link: "#",
+          alt: "Page d'accueil de la plateforme Buddy System",
+        },
+        {
       title: "La Forme By Sport",
       description: "Plateforme complète de gestion de salle de sport développée en Java JEE. Inclut la gestion des abonnements, des plannings et des inscriptions.",
       image: "/Images/essaie_image_perso.png",
@@ -83,17 +116,24 @@ export default function ProjetsPage() {
             {projects.map((project, index) => (
               <article key={index} className="h-full">
                 <Card 
-                  className="bg-gray-800 border-gray-700 hover:border-blue-500 transition-all duration-300 h-full flex flex-col group shadow-lg overflow-hidden"
+                  className="bg-gray-800 border-gray-700 h-full flex flex-col shadow-lg overflow-hidden"
                 >
                   <div className="relative h-64 w-full overflow-hidden">
-                    <Image
-                      src={project.image}
-                      alt={project.alt} // Utilisation du texte alternatif spécifique
-                      fill
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                      priority={index < 2} // Charge les 2 premières images plus vite
-                    />
+                    {project.image ? (
+                      <Image
+                        src={project.image}
+                        alt={project.alt} // Utilisation du texte alternatif spécifique
+                        fill
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        className="object-cover"
+                        priority={index < 2} // Charge les 2 premières images plus vite
+                      />
+                    ) : (
+                      <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-blue-900/60 to-gray-800 text-blue-200">
+                        <Package className="h-10 w-10" aria-hidden="true" />
+                        <span className="text-xs font-bold uppercase tracking-widest">Application interne</span>
+                      </div>
+                    )}
                   </div>
                   <CardHeader>
                     <CardTitle className="text-2xl text-blue-400">{project.title}</CardTitle>

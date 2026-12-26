@@ -2,38 +2,41 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import Image from "next/image";
+import { Package } from "lucide-react";
 import Link from "next/link";
 
 export default function E5() {
     const projects = [
         {
+          title: "Gestion de stock et de matériel informatique",
+          description: "Stage à l’Université de Reims (2026) : application de gestion du stock et des demandes de matériel informatique, de l’analyse jusqu’au déploiement.",
+          image: "/Images/ProjetStage.png",
+          Tags: "Symfony, PHP, MariaDB, JavaScript, HTML, CSS, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP",
+        },
+        {
+          title: "WayFinder - Back-end",
+          description: "Back-end d’une application web de chasse au trésor : gestion des chasses, des énigmes géographiques et des comptes, avec une API sécurisée. Projet en équipe de 5.",
+          image: "/Images/WayFinder.png",
+          Tags: "Symfony 7.4, PHP 8.4, PostgreSQL 16, Twig, Composer, Docker, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP, GitLab",
+        },
+        {
+          title: "WayFinder - Front-end",
+          description: "Interface de jeu pensée pour le mobile : parties seul ou en équipe, énigmes en temps réel, GPS et suivi des scores. Projet en équipe de 5.",
+          image: "/Images/WayFinderFront.png",
+          Tags: "React 19, TypeScript, Vite, Wouter, Bootstrap 5, Bootstrap Icons, Vite PWA, jsQR, ESLint, Prettier, Stylelint, Husky, GitLab",
+        },
+        {
+          title: "Buddy System",
+          description: "Plateforme de mentorat proposée par l’URCA, qui permet aux étudiants internationaux et locaux ainsi qu’aux familles de Reims de se rencontrer, d’échanger et d’organiser des activités : profils, recherche, parrainage, messagerie et événements.",
+          image: "/Images/BuddySystem.png",
+          Tags: "Symfony 7, PHP 8.4, MariaDB, phpMyAdmin, Twig, Bootstrap 5, JavaScript, Codeception, Foundry, Docker",
+        },
+        {
           title: "La Forme By Sport",
           description: "Plateforme complète de gestion pour salles de sport (Inscriptions, plannings, abonnements).",
           image: "/Images/essaie_image_perso.png",
-          link: "#",
           Tags: "JEE, Java, MVC, Méthode Agile, GitHub, Jira"
         },
-        {
-          title: "BiblioNice",
-          description: "Système de gestion de bibliothèque avec catalogue interactif et emprunts automatisés.",
-          image: "/Images/Laravel.png",
-          link: "#",
-          Tags: "PHP, Laravel, MVC, Méthode Agile, GitLab",
-        },
-        {
-          title: "WorkAdventure",
-          description: "Bureau virtuel immersif en local, personnalisation poussée du projet OpenSource.",
-          image: "/Images/WorkAdventure.png",
-          link: "#",
-          Tags: "TypeScript, GitHub, Méthode Agile, Cahier des charges",
-        },
-        {
-          title: "WordPress LIICIS",
-          description: "Site web institutionnel avec plugins PHP personnalisés pour le laboratoire LICIIS.",
-          image: "/Images/Liciis.png",
-          link: "#",
-          Tags: "WordPress, PHP, HTML/CSS, JavaScript",
-        }
       ];
 
     return (
@@ -41,25 +44,28 @@ export default function E5() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-16 text-white">Mes réalisations majeures</h2>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="flex flex-wrap justify-center gap-8">
             {projects.map((project, index) => (
-              <Link 
-                key={index} 
-                href={project.link} 
-                className="group flex flex-col h-full transition-all duration-300 hover:-translate-y-2"
-                title={`Voir le projet ${project.title} de Sandjy Gaudin`}
-              >
-                <Card className="flex flex-col h-full bg-gray-800/40 border-gray-700 overflow-hidden backdrop-blur-sm shadow-xl hover:border-blue-500/50">
+              <div key={index} className="flex flex-col w-full sm:w-[calc(50%-1rem)] lg:w-[calc(33.333%-1.334rem)]">
+                <Card className="flex flex-col h-full bg-gray-800/40 border-gray-700 overflow-hidden backdrop-blur-sm shadow-xl">
                   <div className="relative h-48 w-full overflow-hidden">
-                    <Image
-                      src={project.image}
-                      alt={`Projet ${project.title} développé par Sandjy Gaudin`}
-                      fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-110"
-                    />
+                    {project.image ? (
+                      <Image
+                        src={project.image}
+                        alt={`Projet ${project.title} développé par Sandjy Gaudin`}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 360px"
+                        className="object-cover"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-blue-900/60 to-gray-800 text-blue-200">
+                        <Package className="h-10 w-10" aria-hidden="true" />
+                        <span className="text-xs font-bold uppercase tracking-widest">Application interne</span>
+                      </div>
+                    )}
                   </div>
                   <CardHeader className="p-5">
-                    <CardTitle className="text-xl text-white group-hover:text-blue-400 transition-colors">
+                    <CardTitle className="text-xl text-white">
                       {project.title}
                     </CardTitle>
                   </CardHeader>
@@ -82,7 +88,7 @@ export default function E5() {
                     )}
                   </CardContent>
                 </Card>
-              </Link>
+              </div>
             ))}
           </div>
 
