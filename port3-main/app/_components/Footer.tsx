@@ -66,7 +66,7 @@ export function Footer() {
                     <div>
                         <h4 className="text-sm font-bold uppercase tracking-widest mb-6 text-blue-400">Contact</h4>
                         <p className="text-gray-400 text-sm">Reims, France</p>
-                        <p className="text-gray-300 text-sm font-bold mt-2">sandjygaudin51@gmail.com</p>
+                        <p className="text-gray-300 text-sm font-bold mt-2">sandjy.gaudin@sandjygaudin.fr</p>
                     </div>
                 </div>
 

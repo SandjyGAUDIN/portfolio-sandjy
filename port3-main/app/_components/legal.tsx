@@ -40,7 +40,7 @@ export default function LegalModal() {
                                 <p>
                                     <span className="text-white">Nom :</span> Sandjy Gaudin<br />
                                     <span className="text-white">Statut :</span> Étudiant en BUT Informatique<br />
-                                    <span className="text-white">Contact :</span> sandjygaudin51@gmail.com <br />
+                                    <span className="text-white">Contact :</span> sandjy.gaudin@sandjygaudin.fr <br />
                                     <span className="text-white">Localisation :</span> Reims, France
                                 </p>
                             </section>
@@ -62,7 +62,8 @@ export default function LegalModal() {
                                 <ul className="list-disc ml-5 mt-2 space-y-1 text-gray-400">
                                     <li>Utilisées exclusivement pour répondre à vos demandes de contact.</li>
                                     <li>Conservées pour une durée maximale de 12 mois.</li>
-                                    <li>Ne sont jamais cédées ou vendues à des tiers.</li>
+                                    <li>Sont transmises par le service FormSubmit, qui assure l&apos;envoi du message par email.</li>
+                                    <li>Ne sont jamais vendues à des tiers.</li>
                                 </ul>
                                 <p className="mt-2">
                                     Vous disposez d&apos;un droit d&apos;accès, de rectification et de suppression de vos données en me contactant directement par email.

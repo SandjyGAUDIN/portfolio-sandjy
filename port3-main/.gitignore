@@ -1,0 +1,24 @@
+# Dépendances
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+
+# Variables d'environnement et secrets
+.env*
+
+# Déploiement
+.vercel
+
+# Logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Système
+.DS_Store
+Thumbs.db
