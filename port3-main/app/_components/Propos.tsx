@@ -3,32 +3,9 @@
 export default function Propos() {
   return (
     <section id="Propos" className="min-h-screen py-24 bg-gray-900 text-gray-100">
-      <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-12">
-        {/* Colonne Gauche : CV (Agrandie à 1/2) */}
-        <div className="md:w-1/2">
-          <div className="sticky top-24">
-            <div className="relative group">
-               <iframe
-                src="/documents/Sandjy_CV.pdf#view=fitH&zoom=90"
-                className="w-full h-[600px] border border-gray-700 rounded-xl shadow-2xl" 
-                title="CV de Sandjy Gaudin - Développeur Fullstack" 
-              />
-              <div className="absolute inset-0 bg-blue-600/5 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none rounded-xl"></div>
-            </div>
-            <div className="mt-4 text-center">
-              <a
-                href="/documents/Sandjy_CV.pdf"
-                download="CV_Sandjy_Gaudin.pdf"
-                className="inline-flex items-center text-sm font-bold text-blue-400 hover:text-blue-300 transition-colors bg-blue-400/10 px-4 py-2 rounded-full" 
-              >
-                📥 Télécharger le CV (PDF)
-              </a>
-            </div>
-          </div>
-        </div>
-
-        {/* Colonne Droite : Texte introductif (Ajustée à 1/2) */}
-        <div className="md:w-1/2 space-y-8">
+      <div className="max-w-4xl mx-auto px-6">
+        {/* Présentation et accès au CV */}
+        <div className="space-y-8">
           <h2 className="text-4xl font-bold text-white tracking-tight">À propos de moi</h2> 
           <div className="space-y-6 text-gray-300 text-lg leading-relaxed">
             <p>
@@ -38,6 +15,14 @@ export default function Propos() {
               Mon approche repose sur la création de solutions logicielles personnalisées, robustes et centrées sur l&apos;utilisateur. Passionné par l&apos;architecture logicielle, j&apos;aime transformer des besoins complexes en interfaces simples et efficaces.
             </p>
           </div>
+          <a
+            href="/documents/Sandjy_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block font-bold text-white bg-blue-600 hover:bg-blue-500 transition-colors px-6 py-3 rounded-full"
+          >
+            Voir mon CV (PDF)
+          </a>
         </div>
       </div>
 

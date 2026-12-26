@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Mail, MapPin } from 'lucide-react';
-import { SiGithub, SiLinkedin } from "react-icons/si";
+import { SiGithub, SiLinkerd } from "react-icons/si";
 import { FormEvent, useState } from "react";
 
 const CONTACT_EMAIL = "sandjy.gaudin@sandjygaudin.fr";
@@ -109,7 +109,7 @@ export function ContactSection() {
                   className="bg-gray-800 p-4 rounded-xl hover:bg-blue-600 transition-all hover:-translate-y-1"
                   aria-label="Profil LinkedIn de Sandjy Gaudin"
                 >
-                  <SiLinkedin className="h-6 w-6" />
+                  <SiLinkerd className="h-6 w-6" />
                 </a>
               </div>
             </div>
