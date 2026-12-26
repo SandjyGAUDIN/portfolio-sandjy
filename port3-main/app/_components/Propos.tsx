@@ -15,6 +15,18 @@ export default function Propos() {
               Mon approche repose sur la création de solutions logicielles personnalisées, robustes et centrées sur l&apos;utilisateur. Passionné par l&apos;architecture logicielle, j&apos;aime transformer des besoins complexes en interfaces simples et efficaces.
             </p>
           </div>
+          {/* Mon projet */}
+          <div className="bg-blue-600/10 border border-blue-500/30 p-8 rounded-2xl">
+            <h3 className="text-2xl font-bold text-white mb-4">Mon projet</h3>
+            <div className="space-y-3 text-gray-300 leading-relaxed">
+              <p>
+                Après mon BUT Informatique, je souhaite poursuivre en <strong>Master Informatique, parcours Ingénierie Logicielle</strong>, en <strong>alternance</strong>.
+              </p>
+              <p>
+                Mon objectif est d&apos;approfondir mes compétences en conception et en développement logiciel, et de préciser au fil de ces expériences le métier vers lequel m&apos;orienter.
+              </p>
+            </div>
+          </div>
           <a
             href="/documents/Sandjy_CV.pdf"
             target="_blank"
@@ -23,21 +35,6 @@ export default function Propos() {
           >
             Voir mon CV (PDF)
           </a>
-        </div>
-      </div>
-
-      {/* SECTION : MON PROJET */}
-      <div className="max-w-4xl mx-auto mt-12 px-6">
-        <div className="bg-blue-600/10 border border-blue-500/30 p-8 rounded-2xl">
-          <h3 className="text-2xl font-bold text-white mb-4">Mon projet</h3>
-          <div className="space-y-3 text-gray-300 leading-relaxed">
-            <p>
-              Après mon BUT Informatique, je souhaite poursuivre en <strong>Master Informatique, parcours Ingénierie Logicielle</strong>, en <strong>alternance</strong>.
-            </p>
-            <p>
-              Mon objectif est d&apos;approfondir mes compétences en conception et en développement logiciel, et de préciser au fil de ces expériences le métier vers lequel m&apos;orienter.
-            </p>
-          </div>
         </div>
       </div>
 
@@ -114,7 +111,7 @@ export default function Propos() {
             <div className="space-y-12">
                 <div className="relative pl-8 border-l-2 border-green-500/30">
                     <div className="absolute -left-[9px] top-0 w-4 h-4 bg-green-500 rounded-full shadow-[0_0_10px_#22c55e]"></div>
-                    <span className="text-green-400 text-sm font-bold uppercase tracking-wider">2025 - 2026 (En cours)</span>
+                    <span className="text-green-400 text-sm font-bold uppercase tracking-wider">2025 - 2027 (En cours)</span>
                     <h4 className="text-xl font-bold text-white mt-1 underline underline-offset-4 decoration-blue-500">BUT Informatique - IUT de Reims</h4>
                     <p className="text-gray-300 mt-2">
                         Parcours <strong>Réalisation d&apos;applications</strong> : conception, développement et validation. Spécialisation web et logiciel.
