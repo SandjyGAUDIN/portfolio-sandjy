@@ -2,8 +2,8 @@
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { Mail, MapPin } from 'lucide-react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { Mail, MapPin, Linkedin } from 'lucide-react';
+import { SiGithub } from "react-icons/si";
 import { FormEvent, useState } from "react";
 
 const CONTACT_EMAIL = "sandjy.gaudin@sandjygaudin.fr";
@@ -101,15 +101,15 @@ export function ContactSection() {
                   className="bg-gray-800 p-4 rounded-xl hover:bg-blue-600 transition-all hover:-translate-y-1"
                   aria-label="Profil GitHub de Sandjy Gaudin"
                 >
-                  <FaGithub className="h-6 w-6" />
+                  <SiGithub className="h-6 w-6" />
                 </a>
                 <a 
-                  href="https://www.linkedin.com/in/sandjy-g-665525290/" 
+                  href="https://www.linkedin.com/in/sandjy-gaudin-665525290/" 
                   target="_blank" 
                   className="bg-gray-800 p-4 rounded-xl hover:bg-blue-600 transition-all hover:-translate-y-1"
                   aria-label="Profil LinkedIn de Sandjy Gaudin"
                 >
-                  <FaLinkedin className="h-6 w-6" />
+                  <Linkedin className="h-6 w-6" />
                 </a>
               </div>
             </div>

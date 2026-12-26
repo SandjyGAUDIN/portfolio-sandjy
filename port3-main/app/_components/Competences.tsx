@@ -8,11 +8,17 @@ import icons from "./icons";
 import Autoplay from "embla-carousel-autoplay";
 import { motion, AnimatePresence } from "framer-motion"; 
 
-import { 
-  SiTypescript, SiPython, SiNextdotjs, SiTailwindcss, SiPhp, SiLaravel,
-  SiMysql, SiSqlite, SiMariadb, SiPhpmyadmin,
-  SiDocker, SiGithub, SiApachenetbeanside
+import {
+  SiTypescript, SiJavascript, SiHtml5, SiReact, SiPython, SiNextdotjs, SiTailwindcss,
+  SiPhp, SiSymfony, SiLaravel, SiRust, SiLua, SiWordpress,
+  SiPostgresql, SiMysql, SiSqlite, SiMariadb, SiPhpmyadmin,
+  SiGit, SiGitlab, SiGithub, SiDocker, SiEslint, SiPhpstorm, SiApachenetbeanside, SiApachetomcat,
+  SiTrello, SiLinux, SiClaude, SiGooglegemini
 } from "react-icons/si";
+import {
+  Palette, Bot, Database, Plug, ShieldCheck, TestTube, SearchCode, Wand2, CheckCheck, Rocket,
+  Users, Layers, ClipboardList, Eye, Monitor, PenTool
+} from "lucide-react";
 
 type SkillItem = {
   icon: JSX.Element;
@@ -23,6 +29,7 @@ type SkillsData = {
   languages: SkillItem[];
   databases: SkillItem[];
   services: SkillItem[];
+  methods: SkillItem[];
 };
 
 export function Skills() {
@@ -30,27 +37,65 @@ export function Skills() {
 
   const skillsData: SkillsData = {
     languages: [
-      { icon: <SiTypescript size={40} title="Compétence TypeScript et JavaScript" />, label: "TypeScript/JavaScript" },
-      { icon: <SiPython size={40} title="Expertise Python" />, label: "Python" },
-      { icon: <SiNextdotjs size={40} title="Développement Next.js" />, label: "Next.js (HTML, CSS, JS)" },
-      { icon: <SiTailwindcss size={40} title="Stylisation Tailwind CSS" />, label: "Tailwind" },
-      { icon: <SiPhp size={40} title="Programmation PHP" />, label: "PHP" },
-      { icon: <SiLaravel size={40} title="Framework Laravel" />, label: "Laravel" },
-      { icon: <img src="/Images/java.svg" alt="Expertise Java et JEE - Sandjy Gaudin" width={40} height={40} />, label: "Java et JEE" },
-      { icon: <img src="/Images/Logo_C_sharp.svg" alt="Développement C# .NET - Sandjy Gaudin" width={40} height={40} />, label: "C#" },
+      { icon: <SiPhp size={40} />, label: "PHP" },
+      { icon: <SiSymfony size={40} />, label: "Symfony" },
+      { icon: <SiLaravel size={40} />, label: "Laravel" },
+      { icon: <Plug size={40} />, label: "API Platform" },
+      { icon: <img src="/Images/Logo_C_sharp.svg" alt="" width={40} height={40} />, label: "C# .NET" },
+      { icon: <img src="/Images/java.svg" alt="" width={40} height={40} />, label: "Java et Java EE" },
+      { icon: <Database size={40} />, label: "SQL" },
+      { icon: <SiJavascript size={40} />, label: "JavaScript" },
+      { icon: <SiTypescript size={40} />, label: "TypeScript" },
+      { icon: <SiReact size={40} />, label: "React" },
+      { icon: <SiNextdotjs size={40} />, label: "Next.js" },
+      { icon: <SiHtml5 size={40} />, label: "HTML5" },
+      { icon: <Palette size={40} />, label: "CSS3" },
+      { icon: <SiTailwindcss size={40} />, label: "Tailwind CSS" },
+      { icon: <Layers size={40} />, label: "Twig" },
+      { icon: <SiWordpress size={40} />, label: "WordPress" },
+      { icon: <SiPython size={40} />, label: "Python" },
+      { icon: <SiRust size={40} />, label: "Rust (autodidacte)" },
+      { icon: <SiLua size={40} />, label: "Lua (autodidacte)" },
     ],
     databases: [
-      { icon: <SiMysql size={40} title="Gestion de base de données MySQL" />, label: "MySQL" },
-      { icon: <SiSqlite size={40} title="Utilisation SQLite" />, label: "SQLite" },
-      { icon: <SiMariadb size={40} title="Administration MariaDB" />, label: "MariaDB" },
-      { icon: <SiPhpmyadmin size={40} title="Interface PhpMyAdmin" />, label: "PhpMyAdmin" },
+      { icon: <SiPostgresql size={40} />, label: "PostgreSQL" },
+      { icon: <SiMariadb size={40} />, label: "MariaDB" },
+      { icon: <Database size={40} />, label: "Oracle" },
+      { icon: <SiMysql size={40} />, label: "MySQL" },
+      { icon: <SiSqlite size={40} />, label: "SQLite" },
+      { icon: <SiPhpmyadmin size={40} />, label: "PhpMyAdmin" },
+      { icon: <PenTool size={40} />, label: "Conception de bases" },
     ],
     services: [
-      { icon: <SiDocker size={40} title="Conteneurisation Docker" />, label: "Docker" },
-      { icon: <SiGithub size={40} title="Gestion de version Git et GitHub" />, label: "GitHub/GitLab" },
-      { icon: <SiApachenetbeanside size={40} title="IDE Apache NetBeans" />, label: "NetBeans" },
-      { icon: <img src="/Images/visual-studio-code.svg" alt="Éditeur de code Visual Studio Code" width={40} height={40} />, label: "VS Code & Visual Studio" },
-      { icon : <icons.VSCodeIcon size={40} />, label: "Win'design" }
+      { icon: <SiGit size={40} />, label: "Git" },
+      { icon: <SiGitlab size={40} />, label: "GitLab et GitLab CI" },
+      { icon: <SiGithub size={40} />, label: "GitHub" },
+      { icon: <SiDocker size={40} />, label: "Docker" },
+      { icon: <TestTube size={40} />, label: "Codeception" },
+      { icon: <SearchCode size={40} />, label: "PHPStan" },
+      { icon: <Wand2 size={40} />, label: "PHP CS Fixer" },
+      { icon: <SiEslint size={40} />, label: "ESLint" },
+      { icon: <ShieldCheck size={40} />, label: "GrumPHP" },
+      { icon: <SiPhpstorm size={40} />, label: "PhpStorm" },
+      { icon: <img src="/Images/visual-studio-code.svg" alt="" width={40} height={40} />, label: "VS Code et Visual Studio" },
+      { icon: <SiApachenetbeanside size={40} />, label: "NetBeans" },
+      { icon: <SiApachetomcat size={40} />, label: "Tomcat" },
+      { icon: <icons.VSCodeIcon size={40} />, label: "Win'Design" },
+      { icon: <SiLinux size={40} />, label: "Linux (Ubuntu, Debian)" },
+      { icon: <Monitor size={40} />, label: "Windows" },
+      { icon: <SiTrello size={40} />, label: "Trello" },
+    ],
+    methods: [
+      { icon: <Users size={40} />, label: "Scrum" },
+      { icon: <Layers size={40} />, label: "MVC" },
+      { icon: <ClipboardList size={40} />, label: "Analyse des besoins" },
+      { icon: <Eye size={40} />, label: "Code review" },
+      { icon: <CheckCheck size={40} />, label: "Intégration continue (CI)" },
+      { icon: <Rocket size={40} />, label: "Déploiement continu (autodidacte)" },
+      { icon: <SiClaude size={40} />, label: "Claude Code" },
+      { icon: <Bot size={40} />, label: "ChatGPT" },
+      { icon: <SiGooglegemini size={40} />, label: "Gemini" },
+      { icon: <Wand2 size={40} />, label: "Mistral" },
     ],
   };
 
@@ -63,7 +108,7 @@ export function Skills() {
       <Card className="max-w-4xl mx-auto bg-gray-800 border border-gray-700">
         <CardHeader>
           <nav className="flex flex-wrap justify-center gap-3 mb-6" aria-label="Catégories de compétences">
-            {(["languages", "databases", "services"] as (keyof SkillsData)[]).map((tab) => (
+            {(["languages", "databases", "services", "methods"] as (keyof SkillsData)[]).map((tab) => (
               <Badge
                 key={tab}
                 onClick={() => setActiveTab(tab)}
@@ -78,6 +123,7 @@ export function Skills() {
                 {tab === "languages" && "Langages & Frameworks"}
                 {tab === "databases" && "Bases de données"}
                 {tab === "services" && "Outils & Services"}
+                {tab === "methods" && "Méthodes & IA"}
               </Badge>
             ))}
           </nav>
