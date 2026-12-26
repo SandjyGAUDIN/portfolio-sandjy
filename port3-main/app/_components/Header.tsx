@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Button } from "@/components/ui/button";
 import { Section } from "./Section";
 import { GithubIcon } from "./icons/githubicon";
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Linkedin } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -93,6 +93,11 @@ export const Header = () => {
                             <GithubIcon size={18} />
                         </Button>
                     </Link>
+                    <Link href="https://www.linkedin.com/in/sandjy-g-665525290/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sandjy Gaudin">
+                        <Button variant="ghost" size="sm" className="px-3">
+                            <Linkedin size={18} aria-hidden="true" />
+                        </Button>
+                    </Link>
                 </div>
 
                 <Button 
@@ -129,6 +134,11 @@ export const Header = () => {
                             <Button asChild className="w-full bg-blue-600 hover:bg-blue-700">
                                 <Link href="https://github.com/SandjyGAUDIN" target="_blank">
                                     <GithubIcon size={18} className="mr-2" /> GitHub
+                                </Link>
+                            </Button>
+                            <Button asChild className="w-full bg-blue-600 hover:bg-blue-700">
+                                <Link href="https://www.linkedin.com/in/sandjy-g-665525290/" target="_blank" rel="noopener noreferrer">
+                                    <Linkedin size={18} className="mr-2" aria-hidden="true" /> LinkedIn
                                 </Link>
                             </Button>
                         </Section>
