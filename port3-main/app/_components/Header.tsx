@@ -93,7 +93,7 @@ export const Header = () => {
                             <GithubIcon size={18} />
                         </Button>
                     </Link>
-                    <Link href="https://www.linkedin.com/in/sandjy-g-665525290/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sandjy Gaudin">
+                    <Link href="https://www.linkedin.com/in/sandjy-gaudin/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sandjy Gaudin">
                         <Button variant="ghost" size="sm" className="px-3">
                             <Linkedin size={18} aria-hidden="true" />
                         </Button>
