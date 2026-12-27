@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import ScrollToTop from "./_components/ScrollToTop";
-<meta name="google-site-verification" content="jLbmH3gktu9BjIF4zDv3IoCVTIOM8dD7Cot4BDsJdo8" />
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,6 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://sandjygaudin.fr"),
+  alternates: { canonical: "./" },
   title: "Sandjy Gaudin | Développeur Fullstack & Étudiant BUT Informatique",
   description: "Découvrez le portfolio de Sandjy Gaudin, développeur passionné à Reims. Spécialisé en C#, Web, Next.js et Laravel. Étudiant en BUT Informatique.",
   keywords: ["Sandjy Gaudin", "Développeur Reims", "Portfolio Sandjy Gaudin", "BUT Informatique", "Développeur C#", "Développeur Web"],
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Sandjy Gaudin - Portfolio",
     description: "Développeur Fullstack spécialisé en solutions innovantes.",
-    url: "https://portfoliosandjygaudin.vercel.app",
+    url: "https://sandjygaudin.fr",
     siteName: "Portfolio de Sandjy Gaudin",
     images: [{ 
       url: "/Images/Sandjyphoto.png",
@@ -62,7 +63,7 @@ export default function RootLayout({
     "@type": "Person",
     "name": "Sandjy Gaudin",
     "jobTitle": "Développeur Fullstack",
-    "url": "https://portfoliosandjygaudin.vercel.app",
+    "url": "https://sandjygaudin.fr",
     "sameAs": [
       "https://github.com/SandjyGAUDIN",
       "https://www.linkedin.com/in/sandjy-gaudin-665525290/"
