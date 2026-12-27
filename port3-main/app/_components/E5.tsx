@@ -42,27 +42,6 @@ export default function E5() {
           image: "/Images/essaie_image_perso.png",
           Tags: "JEE, Java, MVC, Méthode Agile, GitHub, Jira"
         },
-        {
-          title: "BiblioNice",
-          repos: [{ label: "Voir sur GitHub", url: "https://github.com/SandjyGAUDIN/Projet_BiblioNice" }, { label: "Version Render", url: "https://github.com/SandjyGAUDIN/BiblioNice-Render" }],
-          description: "Système de gestion de bibliothèque avec catalogue interactif et emprunts automatisés.",
-          image: "/Images/Laravel.png",
-          Tags: "PHP, Laravel, MVC, Méthode Agile, GitLab",
-        },
-        {
-          title: "WorkAdventure",
-          repos: [],
-          description: "Bureau virtuel immersif en local, personnalisation poussée du projet OpenSource.",
-          image: "/Images/WorkAdventure.png",
-          Tags: "TypeScript, GitHub, Méthode Agile, Cahier des charges",
-        },
-        {
-          title: "WordPress LIICIS",
-          repos: [],
-          description: "Site web institutionnel avec plugins PHP personnalisés pour le laboratoire LICIIS.",
-          image: "/Images/Liciis.png",
-          Tags: "WordPress, PHP, HTML/CSS, JavaScript",
-        }
       ];
 
     return (
