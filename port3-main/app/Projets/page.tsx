@@ -14,7 +14,7 @@ export default function ProjetsPage() {
   const projects = [
     {
           title: "Gestion de stock et de matériel informatique",
-          description: "Projet réalisé en stage à l’Université de Reims Champagne-Ardenne (mai - juin 2026) : une application de gestion du stock et des demandes de matériel informatique. J’ai travaillé sur l’analyse du projet, les maquettes, le cahier des charges et la conception de la base de données, puis mis en place et configuré le serveur pour le déploiement.",
+          description: "Projet réalisé en stage à l’Université de Reims Champagne-Ardenne (mai - juin 2026) : une application de gestion du stock et des demandes de matériel informatique. J’ai travaillé sur l’analyse du projet, les maquettes, le cahier des charges et la conception de la base de données, puis mis en place et configuré le serveur pour le déploiement en pré-production.",
           image: "/Images/ProjetStage.png",
           Tags: "Symfony, PHP, MariaDB, JavaScript, HTML, CSS, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP",
           link: "#",

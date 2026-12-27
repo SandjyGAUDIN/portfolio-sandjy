@@ -9,7 +9,7 @@ export default function E5() {
     const projects = [
         {
           title: "Gestion de stock et de matériel informatique",
-          description: "Stage à l’Université de Reims (2026) : application de gestion du stock et des demandes de matériel informatique, de l’analyse jusqu’au déploiement.",
+          description: "Stage à l’Université de Reims (2026) : application de gestion du stock et des demandes de matériel informatique, de l’analyse jusqu’au déploiement en pré-production.",
           image: "/Images/ProjetStage.png",
           Tags: "Symfony, PHP, MariaDB, JavaScript, HTML, CSS, PHP CS Fixer, Twig CS Fixer, PHPStan, GrumPHP",
         },
