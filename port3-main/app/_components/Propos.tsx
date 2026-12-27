@@ -83,7 +83,7 @@ export default function Propos() {
                     <p className="text-gray-400 mb-3 underline decoration-dotted">Reims, France</p>
                     <ul className="list-disc ml-5 space-y-1 text-gray-300 leading-relaxed">
                         <li>Instanciation de <strong>WorkAdventure</strong> sur les serveurs du laboratoire, tests et corrections en TypeScript</li>
-                        <li>Cahier des charges et fonctionnalités demandées ; application de communication en C#</li>
+                        <li>Cahier des charges et fonctionnalités demandées</li>
                     </ul>
                 </div>
 
